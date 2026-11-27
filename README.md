@@ -19,8 +19,8 @@ Com sede em São Paulo e atuação global, combinamos excelência técnica com u
 
 Além de soluções personalizadas, operamos e escalamos plataformas proprietárias:
 
-- **🏨 HotelOS**: ERP completo para gestão de hotéis, pousadas e hostels. Automação operacional e aumento de receita.
-- **🚚 Roterize**: Plataforma inteligente de roteirização e otimização logística para redução de custos e eficiência em entregas.
+- **🏨 [LodgeOS](https://hotel-os.ocasoftware.com.br/#/login)**: gestão de hostels e pousadas. Reservas, recepção, governança, financeiro e site próprio num só lugar, com camas, quartos e unidades no mesmo calendário, Airbnb/Booking/Expedia sincronizados, pré-check-in, upsell e FNRH digital.
+- **🚚 [Routerize](https://routerize.ocasoftware.com.br/#/login)**: gestão de frotas e logística. Rotas, frota, armazém e entregas em tempo real, com app do motorista, armazém com picking e conferência, aprovação de combustível e manutenção da frota.
 - **🛍️ Ticlick**: Solução web para gestão e escala de vendas online, conectando negócios a clientes em tempo recorde.
 
 ---
