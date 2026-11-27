@@ -3,16 +3,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #1A3C34;
-  --color-primary-dark: #0F2620;
-  --color-primary-light: #2C5E52;
+  /* Brand palette (Logo + pattern - OCA, 2026-11) */
+  --color-brand-graphite: #1E262E;
+  --color-brand-mist: #DADADA;
+  --color-brand-olive: #91B352;
+  --color-brand-green: #5EA559;
+
+  --color-primary: #1E262E;
+  --color-primary-dark: #12181D;
+  /* brand green darkened to reach 4.5:1 on white for text/icons */
+  --color-primary-light: #447F40;
   --color-background-light: #F8F9FA;
   --color-background-dark: #121212;
   --color-surface-light: #FFFFFF;
   --color-surface-dark: #1E1E1E;
   --color-text-light: #333333;
   --color-text-dark: #E0E0E0;
-  --color-accent: #C4D6B0;
+  --color-accent: #91B352;
 
   --font-display: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
@@ -34,6 +41,6 @@
     background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-    background: #1A3C34;
+    background: var(--color-primary);
     border-radius: 4px;
 }
